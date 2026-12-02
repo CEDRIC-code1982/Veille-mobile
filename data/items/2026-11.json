@@ -1,7 +1,27 @@
 {
   "month": "2026-11",
-  "updatedAt": "2026-12-01T02:05:07.759Z",
+  "updatedAt": "2026-12-02T10:54:45.578Z",
   "items": [
+    {
+      "id": "52aa18c6a3d9bd16",
+      "title": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
+      "summary": "",
+      "sourceUrl": "https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
+      "sourceName": "GitHub Copilot Changelog",
+      "publishedAt": "2026-11-30T23:04:03.000Z",
+      "collectedAt": "2026-12-02T10:54:40.967Z",
+      "criticality": "background",
+      "trustLevel": "unverified",
+      "categories": [
+        "ai",
+        "ai-models",
+        "tooling"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "10d30964ca066e44",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
     {
       "id": "97174fffe966ea45",
       "title": "v2.1.333",
@@ -9,7 +29,7 @@
       "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
       "sourceName": "Claude Code Releases",
       "publishedAt": "2026-11-30T22:30:49.000Z",
-      "collectedAt": "2026-12-01T02:05:03.183Z",
+      "collectedAt": "2026-12-02T10:54:40.967Z",
       "criticality": "background",
       "trustLevel": "unverified",
       "categories": [
@@ -20,6 +40,26 @@
       "tags": [],
       "impactedProjects": [],
       "fingerprint": "b1b65b01ce90cf18",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "bf3a42422129d9e1",
+      "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+      "summary": "",
+      "sourceUrl": "https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
+      "sourceName": "GitHub Copilot Changelog",
+      "publishedAt": "2026-11-30T21:12:27.000Z",
+      "collectedAt": "2026-12-02T10:54:40.967Z",
+      "criticality": "background",
+      "trustLevel": "unverified",
+      "categories": [
+        "ai",
+        "ai-models",
+        "tooling"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "ae43ec100a986b9e",
       "verificationNote": "non classé : no proposals file was produced"
     },
     {
@@ -43,6 +83,26 @@
       "verificationNote": "non classé : no proposals file was produced"
     },
     {
+      "id": "8a901234fcd146b9",
+      "title": "Automation and more in GitHub Copilot for JetBrains",
+      "summary": "",
+      "sourceUrl": "https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
+      "sourceName": "GitHub Copilot Changelog",
+      "publishedAt": "2026-11-30T19:59:59.000Z",
+      "collectedAt": "2026-12-02T10:54:40.967Z",
+      "criticality": "background",
+      "trustLevel": "unverified",
+      "categories": [
+        "ai",
+        "ai-models",
+        "tooling"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "e1b121a85ef0f53a",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
       "id": "99f1203c621dbf07",
       "title": "Automation and more in GitHub Copilot for JetBrains",
       "summary": "",
@@ -63,13 +123,33 @@
       "verificationNote": "non classé : no proposals file was produced"
     },
     {
+      "id": "2df469a5c36ea149",
+      "title": "GitHub Code Quality enablement and disablement fixes",
+      "summary": "",
+      "sourceUrl": "https://blog.github.com/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes",
+      "sourceName": "GitHub Copilot Changelog",
+      "publishedAt": "2026-11-30T19:41:45.000Z",
+      "collectedAt": "2026-12-02T10:54:40.967Z",
+      "criticality": "background",
+      "trustLevel": "unverified",
+      "categories": [
+        "ai",
+        "ai-models",
+        "tooling"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "988c80fd3c7433b1",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
       "id": "5ea263d5a7178988",
       "title": "iOS 27.3 beta 3 (24C5058a)",
       "summary": "",
       "sourceUrl": "https://developer.apple.com/news/releases/release-20261130f",
       "sourceName": "Apple Developer Releases",
       "publishedAt": "2026-11-30T18:00:00.000Z",
-      "collectedAt": "2026-12-01T02:05:03.183Z",
+      "collectedAt": "2026-12-02T10:54:40.967Z",
       "criticality": "background",
       "trustLevel": "reported",
       "categories": [
@@ -89,7 +169,7 @@
       "sourceUrl": "https://developer.apple.com/news/releases/release-20261130e",
       "sourceName": "Apple Developer Releases",
       "publishedAt": "2026-11-30T18:00:00.000Z",
-      "collectedAt": "2026-12-01T02:05:03.183Z",
+      "collectedAt": "2026-12-02T10:54:40.967Z",
       "criticality": "background",
       "trustLevel": "reported",
       "categories": [
@@ -103,13 +183,33 @@
       "verificationNote": "non classé : no proposals file was produced"
     },
     {
+      "id": "85cc3f2229a45279",
+      "title": "npm batch approval releases for staged packages",
+      "summary": "",
+      "sourceUrl": "https://blog.github.com/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages",
+      "sourceName": "GitHub Copilot Changelog",
+      "publishedAt": "2026-11-30T17:36:51.000Z",
+      "collectedAt": "2026-12-02T10:54:40.967Z",
+      "criticality": "background",
+      "trustLevel": "unverified",
+      "categories": [
+        "ai",
+        "ai-models",
+        "tooling"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "5cb33dbd4b14b950",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
       "id": "8c457a92fcd370ba",
       "title": "Apple Podcasts reveals the top shows of 2026 and introduces Replay",
       "summary": "",
       "sourceUrl": "https://www.apple.com/newsroom/2026/11/apple-podcasts-reveals-the-top-shows-of-2026-and-introduces-replay",
       "sourceName": "Apple Newsroom",
       "publishedAt": "2026-11-30T15:59:04.228Z",
-      "collectedAt": "2026-12-01T02:05:03.183Z",
+      "collectedAt": "2026-12-02T10:54:40.967Z",
       "criticality": "background",
       "trustLevel": "unverified",
       "categories": [
