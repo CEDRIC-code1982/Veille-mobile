@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-21T21:04:25.983Z",
+  "updatedAt": "2026-12-22T19:21:00.717Z",
   "items": [
     {
       "id": "096d197cc7153450",
@@ -8,8 +8,8 @@
       "summary": "",
       "sourceUrl": "https://www.bluetooth.com/specifications/bluetooth-core-specification",
       "sourceName": "Bluetooth Core Specification",
-      "publishedAt": "2026-12-21T21:04:20.263Z",
-      "collectedAt": "2026-12-21T21:04:20.263Z",
+      "publishedAt": "2026-12-22T19:20:50.233Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
       "criticality": "background",
       "trustLevel": "reported",
       "categories": [
@@ -27,8 +27,8 @@
       "summary": "",
       "sourceUrl": "https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x",
       "sourceName": "Google Developers Blog",
-      "publishedAt": "2026-12-21T21:04:20.263Z",
-      "collectedAt": "2026-12-21T21:04:20.263Z",
+      "publishedAt": "2026-12-22T19:20:50.233Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
       "criticality": "background",
       "trustLevel": "unverified",
       "categories": [
@@ -37,7 +37,7 @@
       ],
       "tags": [],
       "impactedProjects": [],
-      "fingerprint": "08d79df5442826b7",
+      "fingerprint": "9b15c2139323496d",
       "verificationNote": "non classé : no proposals file was produced"
     },
     {
@@ -46,8 +46,8 @@
       "summary": "",
       "sourceUrl": "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm",
       "sourceName": "Google Developers Blog",
-      "publishedAt": "2026-12-21T21:04:20.263Z",
-      "collectedAt": "2026-12-21T21:04:20.263Z",
+      "publishedAt": "2026-12-22T19:20:50.233Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
       "criticality": "background",
       "trustLevel": "unverified",
       "categories": [
@@ -56,7 +56,7 @@
       ],
       "tags": [],
       "impactedProjects": [],
-      "fingerprint": "383e59d96c29d4b4",
+      "fingerprint": "0060c6212c6b97fd",
       "verificationNote": "non classé : no proposals file was produced"
     },
     {
@@ -65,8 +65,8 @@
       "summary": "",
       "sourceUrl": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators",
       "sourceName": "Google Developers Blog",
-      "publishedAt": "2026-12-21T21:04:20.263Z",
-      "collectedAt": "2026-12-21T21:04:20.263Z",
+      "publishedAt": "2026-12-22T19:20:50.233Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
       "criticality": "background",
       "trustLevel": "unverified",
       "categories": [
@@ -75,7 +75,877 @@
       ],
       "tags": [],
       "impactedProjects": [],
-      "fingerprint": "247f97ff8f463451",
+      "fingerprint": "eea30b62211651a0",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "18c39a40291df888",
+      "title": "Google AI Studio: Publish more, see your data, track usage",
+      "summary": "",
+      "sourceUrl": "https://developers.googleblog.com/publish-more-apps-google-ai-studio",
+      "sourceName": "Google Developers Blog",
+      "publishedAt": "2026-12-22T19:20:50.233Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
+      "criticality": "background",
+      "trustLevel": "unverified",
+      "categories": [
+        "ai",
+        "ai-models"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "3027dd8fbab0d3e3",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "19e5bf25f88546e5",
+      "title": "Disaggregated Serving for Hybrid MoE Models: Scaling GLM-5.3-Flash on Ironwood TPU with SGLang-TorchTPU",
+      "summary": "",
+      "sourceUrl": "https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu",
+      "sourceName": "Google Developers Blog",
+      "publishedAt": "2026-12-22T19:20:50.233Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
+      "criticality": "background",
+      "trustLevel": "unverified",
+      "categories": [
+        "ai",
+        "ai-models"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "72958df6944fc833",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "1ebe0f2b351012e6",
+      "title": "Release notes",
+      "summary": "",
+      "sourceUrl": "https://developers.google.com/ml-kit/release-notes",
+      "sourceName": "ML Kit Release Notes",
+      "publishedAt": "2026-12-22T19:20:50.233Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
+      "criticality": "background",
+      "trustLevel": "reported",
+      "categories": [
+        "android",
+        "ai",
+        "on-device-ai",
+        "tooling"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "bdb5fe04962f3c85",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "22296eb19ea2c2f6",
+      "title": "Deprecations",
+      "summary": "",
+      "sourceUrl": "https://platform.openai.com/docs/deprecations",
+      "sourceName": "OpenAI Deprecations",
+      "publishedAt": "2026-12-22T19:20:50.233Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
+      "criticality": "background",
+      "trustLevel": "reported",
+      "categories": [
+        "ai",
+        "ai-models"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "4a26ad87bd23c0c3",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "2ac662027d2e772d",
+      "title": "NFC overview",
+      "summary": "",
+      "sourceUrl": "https://developer.android.com/develop/connectivity/nfc",
+      "sourceName": "Android NFC Overview",
+      "publishedAt": "2026-12-22T19:20:50.233Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
+      "criticality": "background",
+      "trustLevel": "reported",
+      "categories": [
+        "android",
+        "nfc"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "4192095c63bfac47",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "3a50ff8a2bd44672",
+      "title": "Self evolving AI in practice: Six emerging enterprise patterns",
+      "summary": "",
+      "sourceUrl": "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns",
+      "sourceName": "Google Developers Blog",
+      "publishedAt": "2026-12-22T19:20:50.233Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
+      "criticality": "background",
+      "trustLevel": "unverified",
+      "categories": [
+        "ai",
+        "ai-models"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "f9550763d70edf40",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "3c14516c0db1eabd",
+      "title": "iOS 27",
+      "summary": "",
+      "sourceUrl": "https://www.apple.com/ios",
+      "sourceName": "Apple iOS Features",
+      "publishedAt": "2026-12-22T19:20:50.233Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
+      "criticality": "background",
+      "trustLevel": "unverified",
+      "categories": [
+        "ios",
+        "os-release"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "645ca99fa7f9e185",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "3c905d8fdb0407a3",
+      "title": "iPhone",
+      "summary": "",
+      "sourceUrl": "https://www.apple.com/iphone",
+      "sourceName": "Apple iPhone Lineup",
+      "publishedAt": "2026-12-22T19:20:50.233Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
+      "criticality": "background",
+      "trustLevel": "unverified",
+      "categories": [
+        "ios",
+        "hardware"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "1d467ae2b4e43114",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "3ee9831efa64bb65",
+      "title": "Meet Google Play's target API level requirement",
+      "summary": "",
+      "sourceUrl": "https://developer.android.com/google/play/requirements/target-sdk",
+      "sourceName": "Android Target API Level Requirements",
+      "publishedAt": "2026-12-22T19:20:50.233Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
+      "criticality": "background",
+      "trustLevel": "reported",
+      "categories": [
+        "android",
+        "policy",
+        "background"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "0f807ec5d8b9a858",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "3f0dbcfe29654c48",
+      "title": "Apple Foundation Models",
+      "summary": "",
+      "sourceUrl": "https://developer.apple.com/documentation/foundationmodels.md",
+      "sourceName": "Apple Foundation Models",
+      "publishedAt": "2026-12-22T19:20:50.233Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
+      "criticality": "background",
+      "trustLevel": "reported",
+      "categories": [
+        "ios",
+        "ai",
+        "on-device-ai"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "1911cf78056ab77c",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "448098d15b4171d6",
+      "title": "News",
+      "summary": "",
+      "sourceUrl": "https://www.anthropic.com/news",
+      "sourceName": "Anthropic News",
+      "publishedAt": "2026-12-22T19:20:50.233Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
+      "criticality": "background",
+      "trustLevel": "unverified",
+      "categories": [
+        "ai",
+        "ai-models"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "0ecfffb5cd36bcd5",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "45990b87076caa50",
+      "title": "Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs",
+      "summary": "",
+      "sourceUrl": "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus",
+      "sourceName": "Google Developers Blog",
+      "publishedAt": "2026-12-22T19:20:50.233Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
+      "criticality": "background",
+      "trustLevel": "unverified",
+      "categories": [
+        "ai",
+        "ai-models"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "74497822a70b988d",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "48d10538be47eb56",
+      "title": "Bringing Health AI to the Edge with MedGemma 2",
+      "summary": "",
+      "sourceUrl": "https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2",
+      "sourceName": "Google Developers Blog",
+      "publishedAt": "2026-12-22T19:20:50.233Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
+      "criticality": "background",
+      "trustLevel": "unverified",
+      "categories": [
+        "ai",
+        "ai-models"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "4050016b397afb22",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "5549e5fad9f12c5d",
+      "title": "Release notes - Gemini API",
+      "summary": "",
+      "sourceUrl": "https://ai.google.dev/gemini-api/docs/changelog",
+      "sourceName": "Gemini API Release Notes",
+      "publishedAt": "2026-12-22T19:20:50.233Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
+      "criticality": "background",
+      "trustLevel": "reported",
+      "categories": [
+        "ai",
+        "ai-models"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "8beb0b67eb4a994a",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "588df73365827401",
+      "title": "App Review Guidelines",
+      "summary": "",
+      "sourceUrl": "https://developer.apple.com/app-store/review/guidelines",
+      "sourceName": "App Store Review Guidelines",
+      "publishedAt": "2026-12-22T19:20:50.233Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
+      "criticality": "background",
+      "trustLevel": "reported",
+      "categories": [
+        "ios",
+        "policy"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "8aee35893ee7e7a0",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "62c30b8b5ebb0045",
+      "title": "Announcing ADK for Java 2.0: Graph-Based Workflows for Production JVM Agents",
+      "summary": "",
+      "sourceUrl": "https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents",
+      "sourceName": "Google Developers Blog",
+      "publishedAt": "2026-12-22T19:20:50.233Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
+      "criticality": "background",
+      "trustLevel": "unverified",
+      "categories": [
+        "ai",
+        "ai-models"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "42ca8ac21314ff7e",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "6983acc0237ba70c",
+      "title": "Blog Posts",
+      "summary": "",
+      "sourceUrl": "https://ai.meta.com/blog",
+      "sourceName": "Meta AI Blog",
+      "publishedAt": "2026-12-22T19:20:50.233Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
+      "criticality": "background",
+      "trustLevel": "unverified",
+      "categories": [
+        "ai",
+        "ai-models"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "a94244eeb5b7292f",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "6ab7b7c8c0c1d792",
+      "title": "On-device structured decisions in Google AI Edge Gallery",
+      "summary": "",
+      "sourceUrl": "https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery",
+      "sourceName": "Google Developers Blog",
+      "publishedAt": "2026-12-22T19:20:50.233Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
+      "criticality": "background",
+      "trustLevel": "unverified",
+      "categories": [
+        "ai",
+        "ai-models"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "232531e8fb0c163d",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "6d94febe7e6d6ab9",
+      "title": "Latest updates from Mistral.",
+      "summary": "",
+      "sourceUrl": "https://mistral.ai/news",
+      "sourceName": "Mistral News",
+      "publishedAt": "2026-12-22T19:20:50.233Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
+      "criticality": "background",
+      "trustLevel": "unverified",
+      "categories": [
+        "ai",
+        "ai-models"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "59d8d4957c85e0b7",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "71e0b81428177734",
+      "title": "Updates",
+      "summary": "",
+      "sourceUrl": "https://platform.openai.com/docs/changelog",
+      "sourceName": "OpenAI Platform Changelog",
+      "publishedAt": "2026-12-22T19:20:50.233Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
+      "criticality": "background",
+      "trustLevel": "reported",
+      "categories": [
+        "ai",
+        "ai-models"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "e8899a7444bf1f54",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "76123f625a1b7c7d",
+      "title": "Features and APIs — 17",
+      "summary": "",
+      "sourceUrl": "https://developer.android.com/about/versions/17/features",
+      "sourceName": "Android Platform Features",
+      "publishedAt": "2026-12-22T19:20:50.233Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
+      "criticality": "background",
+      "trustLevel": "reported",
+      "categories": [
+        "android",
+        "os-release"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "d8539a419cd8820b",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "80ef39dd700d8f47",
+      "title": "Upgrading from TensorFlow Lite to LiteRT for faster, smaller, more capable apps",
+      "summary": "",
+      "sourceUrl": "https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps",
+      "sourceName": "Google Developers Blog",
+      "publishedAt": "2026-12-22T19:20:50.233Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
+      "criticality": "background",
+      "trustLevel": "unverified",
+      "categories": [
+        "ai",
+        "ai-models"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "916f515a2f5364dc",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "828f8b21ba13074a",
+      "title": "What's new in TensorFlow 2.22",
+      "summary": "",
+      "sourceUrl": "https://developers.googleblog.com/whats-new-in-tensorflow-222",
+      "sourceName": "Google Developers Blog",
+      "publishedAt": "2026-12-22T19:20:50.233Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
+      "criticality": "background",
+      "trustLevel": "unverified",
+      "categories": [
+        "ai",
+        "ai-models"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "40608058a7474a39",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "8a0baafe096365ac",
+      "title": "Host-based card emulation overview",
+      "summary": "",
+      "sourceUrl": "https://developer.android.com/develop/connectivity/nfc/hce",
+      "sourceName": "Android Host Card Emulation",
+      "publishedAt": "2026-12-22T19:20:50.233Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
+      "criticality": "background",
+      "trustLevel": "reported",
+      "categories": [
+        "android",
+        "nfc"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "663aabf8d95477ad",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "8d9559bfafa69532",
+      "title": "Bluetooth Low Energy",
+      "summary": "",
+      "sourceUrl": "https://developer.android.com/develop/connectivity/bluetooth/ble/ble-overview",
+      "sourceName": "Android Bluetooth Low Energy",
+      "publishedAt": "2026-12-22T19:20:50.233Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
+      "criticality": "background",
+      "trustLevel": "reported",
+      "categories": [
+        "android",
+        "ble"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "247e36399da319d2",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "91ef205a123405e9",
+      "title": "Behavior changes: all apps — 17",
+      "summary": "",
+      "sourceUrl": "https://developer.android.com/about/versions/17/behavior-changes-all",
+      "sourceName": "Android Behavior Changes",
+      "publishedAt": "2026-12-22T19:20:50.233Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
+      "criticality": "background",
+      "trustLevel": "reported",
+      "categories": [
+        "android",
+        "os-release",
+        "background"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "b6875adf63ad54c9",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "94afa2f61c55db39",
+      "title": "Changelog",
+      "summary": "",
+      "sourceUrl": "https://expo.dev/changelog",
+      "sourceName": "Expo Changelog",
+      "publishedAt": "2026-12-22T19:20:50.233Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
+      "criticality": "background",
+      "trustLevel": "reported",
+      "categories": [
+        "react-native",
+        "tooling"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "3a428a94e6ceded2",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "98736a1f67383b98",
+      "title": "Developer Program Deadlines",
+      "summary": "",
+      "sourceUrl": "https://support.google.com/googleplay/android-developer/answer/9934569",
+      "sourceName": "Play Console Policy Updates",
+      "publishedAt": "2026-12-22T19:20:50.233Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
+      "criticality": "background",
+      "trustLevel": "reported",
+      "categories": [
+        "android",
+        "policy"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "c7d433844a2abd00",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "9c4e07163f8fe1ab",
+      "title": "The Engineering team builds the infrastructure that makes Claude reliable and trustworthy. We translate our research into production systems, and share what we",
+      "summary": "",
+      "sourceUrl": "https://www.anthropic.com/engineering",
+      "sourceName": "Anthropic Engineering",
+      "publishedAt": "2026-12-22T19:20:50.233Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
+      "criticality": "background",
+      "trustLevel": "unverified",
+      "categories": [
+        "ai",
+        "ai-models"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "d138bb2d7d31b399",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "a056fd2a0f00b05e",
+      "title": "AI on Android",
+      "summary": "",
+      "sourceUrl": "https://developer.android.com/ai",
+      "sourceName": "Android AI Overview",
+      "publishedAt": "2026-12-22T19:20:50.233Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
+      "criticality": "background",
+      "trustLevel": "reported",
+      "categories": [
+        "android",
+        "ai",
+        "on-device-ai"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "48e119ebf7efe066",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "ab3e164de0b762ee",
+      "title": "Apple security releases",
+      "summary": "",
+      "sourceUrl": "https://support.apple.com/en-us/100100",
+      "sourceName": "Apple Security Releases",
+      "publishedAt": "2026-12-22T19:20:50.233Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
+      "criticality": "background",
+      "trustLevel": "reported",
+      "categories": [
+        "ios",
+        "os-release"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "e3fe8541d897a0e4",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "b0e96dfb1724c8a4",
+      "title": "Model deprecations",
+      "summary": "",
+      "sourceUrl": "https://docs.claude.com/en/docs/about-claude/model-deprecations",
+      "sourceName": "Claude Model Deprecations",
+      "publishedAt": "2026-12-22T19:20:50.233Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
+      "criticality": "background",
+      "trustLevel": "reported",
+      "categories": [
+        "ai",
+        "ai-models"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "5bc49a8dfbad066c",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "c8e1b3c8969fd186",
+      "title": "Android Studio Rabbit 3",
+      "summary": "",
+      "sourceUrl": "https://developer.android.com/studio/releases",
+      "sourceName": "Android Studio Releases",
+      "publishedAt": "2026-12-22T19:20:50.233Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
+      "criticality": "background",
+      "trustLevel": "reported",
+      "categories": [
+        "android",
+        "tooling"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "5143a0419472fb43",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "cadc7fa9ab3a754c",
+      "title": "Gemini Nano",
+      "summary": "",
+      "sourceUrl": "https://developer.android.com/ai/gemini-nano",
+      "sourceName": "Gemini Nano on Android",
+      "publishedAt": "2026-12-22T19:20:50.233Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
+      "criticality": "background",
+      "trustLevel": "reported",
+      "categories": [
+        "android",
+        "ai",
+        "on-device-ai"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "46f4c4b6feb14687",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "d190af0c213c7f27",
+      "title": "Release Notes",
+      "summary": "",
+      "sourceUrl": "https://developers.google.com/android/guides/releases",
+      "sourceName": "Play Services Releases",
+      "publishedAt": "2026-12-22T19:20:50.233Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
+      "criticality": "background",
+      "trustLevel": "reported",
+      "categories": [
+        "android",
+        "tooling"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "63143c02de625287",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "e1be44dd8d2f26e8",
+      "title": "Claude Platform release notes",
+      "summary": "",
+      "sourceUrl": "https://docs.claude.com/en/release-notes/overview",
+      "sourceName": "Claude Platform Release Notes",
+      "publishedAt": "2026-12-22T19:20:50.233Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
+      "criticality": "background",
+      "trustLevel": "reported",
+      "categories": [
+        "ai",
+        "ai-models"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "35d306a68757042a",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "efafbce0ddd94ebb",
+      "title": "New features and behavior changes — 18",
+      "summary": "",
+      "sourceUrl": "https://developer.android.com/about/versions/18/features",
+      "sourceName": "Android Platform Features",
+      "publishedAt": "2026-12-22T19:20:50.233Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
+      "criticality": "background",
+      "trustLevel": "reported",
+      "categories": [
+        "android",
+        "os-release"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "9074a54e60a1f94a",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "bb45041cbcc5558b",
+      "title": "v2.1.356",
+      "summary": "",
+      "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
+      "sourceName": "Claude Code Releases",
+      "publishedAt": "2026-12-22T18:45:18.000Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
+      "criticality": "background",
+      "trustLevel": "unverified",
+      "categories": [
+        "ai",
+        "ai-models",
+        "tooling"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "e1d3873ade4eea3e",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "8879b17e264a4fa2",
+      "title": "iPadOS 27.4 beta 1 v2 (24D5036l)",
+      "summary": "",
+      "sourceUrl": "https://developer.apple.com/news/releases/release-20261222e",
+      "sourceName": "Apple Developer Releases",
+      "publishedAt": "2026-12-22T18:00:00.000Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
+      "criticality": "background",
+      "trustLevel": "reported",
+      "categories": [
+        "ios",
+        "os-release",
+        "tooling"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "1eab06f3d67e4185",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "906920d70c250455",
+      "title": "iOS 27.4 beta 1 v2 (24D5036l)",
+      "summary": "",
+      "sourceUrl": "https://developer.apple.com/news/releases/release-20261222f",
+      "sourceName": "Apple Developer Releases",
+      "publishedAt": "2026-12-22T18:00:00.000Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
+      "criticality": "background",
+      "trustLevel": "reported",
+      "categories": [
+        "ios",
+        "os-release",
+        "tooling"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "e207259a12c97d4e",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "454baa5b30b09a75",
+      "title": "Secret scanning adds a detector for Confluent",
+      "summary": "",
+      "sourceUrl": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
+      "sourceName": "GitHub Copilot Changelog",
+      "publishedAt": "2026-12-22T17:07:53.000Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
+      "criticality": "background",
+      "trustLevel": "unverified",
+      "categories": [
+        "ai",
+        "ai-models",
+        "tooling"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "a24069e9c793273e",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "b7b8145ad21e8d82",
+      "title": "Public monitoring adds alerts for generic patterns",
+      "summary": "",
+      "sourceUrl": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns",
+      "sourceName": "GitHub Copilot Changelog",
+      "publishedAt": "2026-12-22T17:03:34.000Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
+      "criticality": "background",
+      "trustLevel": "unverified",
+      "categories": [
+        "ai",
+        "ai-models",
+        "tooling"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "adb61792dad87bfc",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "8fbd812baa4231ae",
+      "title": "v2.1.355",
+      "summary": "",
+      "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
+      "sourceName": "Claude Code Releases",
+      "publishedAt": "2026-12-22T05:55:45.000Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
+      "criticality": "background",
+      "trustLevel": "unverified",
+      "categories": [
+        "ai",
+        "ai-models",
+        "tooling"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "68bc027b845690d5",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "008881737e4b0659",
+      "title": "Email notification fixes on github.com",
+      "summary": "",
+      "sourceUrl": "https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com",
+      "sourceName": "GitHub Copilot Changelog",
+      "publishedAt": "2026-12-21T22:29:48.000Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
+      "criticality": "background",
+      "trustLevel": "unverified",
+      "categories": [
+        "ai",
+        "ai-models",
+        "tooling"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "f3ba1462980b7a7c",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "60d3617e4c07d58d",
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+      "summary": "",
+      "sourceUrl": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot",
+      "sourceName": "GitHub Copilot Changelog",
+      "publishedAt": "2026-12-21T22:00:36.000Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
+      "criticality": "background",
+      "trustLevel": "unverified",
+      "categories": [
+        "ai",
+        "ai-models",
+        "tooling"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "486e904ea8b3c72e",
       "verificationNote": "non classé : no proposals file was produced"
     },
     {
@@ -98,25 +968,6 @@
       "verificationNote": "non classé : no proposals file was produced"
     },
     {
-      "id": "18c39a40291df888",
-      "title": "Google AI Studio: Publish more, see your data, track usage",
-      "summary": "",
-      "sourceUrl": "https://developers.googleblog.com/publish-more-apps-google-ai-studio",
-      "sourceName": "Google Developers Blog",
-      "publishedAt": "2026-12-21T21:04:20.263Z",
-      "collectedAt": "2026-12-21T21:04:20.263Z",
-      "criticality": "background",
-      "trustLevel": "unverified",
-      "categories": [
-        "ai",
-        "ai-models"
-      ],
-      "tags": [],
-      "impactedProjects": [],
-      "fingerprint": "44a74d5ea4dd5df8",
-      "verificationNote": "non classé : no proposals file was produced"
-    },
-    {
       "id": "1adb4b14fd9264c8",
       "title": "The Engineering team builds the infrastructure that makes Claude reliable and trustworthy. We translate our research into production systems, and share what we",
       "summary": "",
@@ -133,46 +984,6 @@
       "tags": [],
       "impactedProjects": [],
       "fingerprint": "5ead51b2a1805d7e",
-      "verificationNote": "non classé : no proposals file was produced"
-    },
-    {
-      "id": "1ebe0f2b351012e6",
-      "title": "Release notes",
-      "summary": "",
-      "sourceUrl": "https://developers.google.com/ml-kit/release-notes",
-      "sourceName": "ML Kit Release Notes",
-      "publishedAt": "2026-12-21T21:04:20.263Z",
-      "collectedAt": "2026-12-21T21:04:20.263Z",
-      "criticality": "background",
-      "trustLevel": "reported",
-      "categories": [
-        "android",
-        "ai",
-        "on-device-ai",
-        "tooling"
-      ],
-      "tags": [],
-      "impactedProjects": [],
-      "fingerprint": "bdb5fe04962f3c85",
-      "verificationNote": "non classé : no proposals file was produced"
-    },
-    {
-      "id": "22296eb19ea2c2f6",
-      "title": "Deprecations",
-      "summary": "",
-      "sourceUrl": "https://platform.openai.com/docs/deprecations",
-      "sourceName": "OpenAI Deprecations",
-      "publishedAt": "2026-12-21T21:04:20.263Z",
-      "collectedAt": "2026-12-21T21:04:20.263Z",
-      "criticality": "background",
-      "trustLevel": "reported",
-      "categories": [
-        "ai",
-        "ai-models"
-      ],
-      "tags": [],
-      "impactedProjects": [],
-      "fingerprint": "4a26ad87bd23c0c3",
       "verificationNote": "non classé : no proposals file was produced"
     },
     {
@@ -215,25 +1026,6 @@
       "verificationNote": "non classé : no proposals file was produced"
     },
     {
-      "id": "2ac662027d2e772d",
-      "title": "NFC overview",
-      "summary": "",
-      "sourceUrl": "https://developer.android.com/develop/connectivity/nfc",
-      "sourceName": "Android NFC Overview",
-      "publishedAt": "2026-12-21T21:04:20.263Z",
-      "collectedAt": "2026-12-21T21:04:20.263Z",
-      "criticality": "background",
-      "trustLevel": "reported",
-      "categories": [
-        "android",
-        "nfc"
-      ],
-      "tags": [],
-      "impactedProjects": [],
-      "fingerprint": "4192095c63bfac47",
-      "verificationNote": "non classé : no proposals file was produced"
-    },
-    {
       "id": "339219ad0e9ba0a6",
       "title": "New features and behavior changes — 18",
       "summary": "",
@@ -272,350 +1064,6 @@
       "verificationNote": "non classé : no proposals file was produced"
     },
     {
-      "id": "3a50ff8a2bd44672",
-      "title": "Self evolving AI in practice: Six emerging enterprise patterns",
-      "summary": "",
-      "sourceUrl": "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns",
-      "sourceName": "Google Developers Blog",
-      "publishedAt": "2026-12-21T21:04:20.263Z",
-      "collectedAt": "2026-12-21T21:04:20.263Z",
-      "criticality": "background",
-      "trustLevel": "unverified",
-      "categories": [
-        "ai",
-        "ai-models"
-      ],
-      "tags": [],
-      "impactedProjects": [],
-      "fingerprint": "d5ec43b7a5fa5873",
-      "verificationNote": "non classé : no proposals file was produced"
-    },
-    {
-      "id": "3c14516c0db1eabd",
-      "title": "iOS 27",
-      "summary": "",
-      "sourceUrl": "https://www.apple.com/ios",
-      "sourceName": "Apple iOS Features",
-      "publishedAt": "2026-12-21T21:04:20.263Z",
-      "collectedAt": "2026-12-21T21:04:20.263Z",
-      "criticality": "background",
-      "trustLevel": "unverified",
-      "categories": [
-        "ios",
-        "os-release"
-      ],
-      "tags": [],
-      "impactedProjects": [],
-      "fingerprint": "645ca99fa7f9e185",
-      "verificationNote": "non classé : no proposals file was produced"
-    },
-    {
-      "id": "3c905d8fdb0407a3",
-      "title": "iPhone",
-      "summary": "",
-      "sourceUrl": "https://www.apple.com/iphone",
-      "sourceName": "Apple iPhone Lineup",
-      "publishedAt": "2026-12-21T21:04:20.263Z",
-      "collectedAt": "2026-12-21T21:04:20.263Z",
-      "criticality": "background",
-      "trustLevel": "unverified",
-      "categories": [
-        "ios",
-        "hardware"
-      ],
-      "tags": [],
-      "impactedProjects": [],
-      "fingerprint": "1d467ae2b4e43114",
-      "verificationNote": "non classé : no proposals file was produced"
-    },
-    {
-      "id": "3f0dbcfe29654c48",
-      "title": "Apple Foundation Models",
-      "summary": "",
-      "sourceUrl": "https://developer.apple.com/documentation/foundationmodels.md",
-      "sourceName": "Apple Foundation Models",
-      "publishedAt": "2026-12-21T21:04:20.263Z",
-      "collectedAt": "2026-12-21T21:04:20.263Z",
-      "criticality": "background",
-      "trustLevel": "reported",
-      "categories": [
-        "ios",
-        "ai",
-        "on-device-ai"
-      ],
-      "tags": [],
-      "impactedProjects": [],
-      "fingerprint": "1911cf78056ab77c",
-      "verificationNote": "non classé : no proposals file was produced"
-    },
-    {
-      "id": "45990b87076caa50",
-      "title": "Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs",
-      "summary": "",
-      "sourceUrl": "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus",
-      "sourceName": "Google Developers Blog",
-      "publishedAt": "2026-12-21T21:04:20.263Z",
-      "collectedAt": "2026-12-21T21:04:20.263Z",
-      "criticality": "background",
-      "trustLevel": "unverified",
-      "categories": [
-        "ai",
-        "ai-models"
-      ],
-      "tags": [],
-      "impactedProjects": [],
-      "fingerprint": "0bb8161e7374a6ad",
-      "verificationNote": "non classé : no proposals file was produced"
-    },
-    {
-      "id": "48d10538be47eb56",
-      "title": "Bringing Health AI to the Edge with MedGemma 2",
-      "summary": "",
-      "sourceUrl": "https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2",
-      "sourceName": "Google Developers Blog",
-      "publishedAt": "2026-12-21T21:04:20.263Z",
-      "collectedAt": "2026-12-21T21:04:20.263Z",
-      "criticality": "background",
-      "trustLevel": "unverified",
-      "categories": [
-        "ai",
-        "ai-models"
-      ],
-      "tags": [],
-      "impactedProjects": [],
-      "fingerprint": "3200801d89710df0",
-      "verificationNote": "non classé : no proposals file was produced"
-    },
-    {
-      "id": "5549e5fad9f12c5d",
-      "title": "Release notes - Gemini API",
-      "summary": "",
-      "sourceUrl": "https://ai.google.dev/gemini-api/docs/changelog",
-      "sourceName": "Gemini API Release Notes",
-      "publishedAt": "2026-12-21T21:04:20.263Z",
-      "collectedAt": "2026-12-21T21:04:20.263Z",
-      "criticality": "background",
-      "trustLevel": "reported",
-      "categories": [
-        "ai",
-        "ai-models"
-      ],
-      "tags": [],
-      "impactedProjects": [],
-      "fingerprint": "8beb0b67eb4a994a",
-      "verificationNote": "non classé : no proposals file was produced"
-    },
-    {
-      "id": "588df73365827401",
-      "title": "App Review Guidelines",
-      "summary": "",
-      "sourceUrl": "https://developer.apple.com/app-store/review/guidelines",
-      "sourceName": "App Store Review Guidelines",
-      "publishedAt": "2026-12-21T21:04:20.263Z",
-      "collectedAt": "2026-12-21T21:04:20.263Z",
-      "criticality": "background",
-      "trustLevel": "reported",
-      "categories": [
-        "ios",
-        "policy"
-      ],
-      "tags": [],
-      "impactedProjects": [],
-      "fingerprint": "8aee35893ee7e7a0",
-      "verificationNote": "non classé : no proposals file was produced"
-    },
-    {
-      "id": "62c30b8b5ebb0045",
-      "title": "Announcing ADK for Java 2.0: Graph-Based Workflows for Production JVM Agents",
-      "summary": "",
-      "sourceUrl": "https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents",
-      "sourceName": "Google Developers Blog",
-      "publishedAt": "2026-12-21T21:04:20.263Z",
-      "collectedAt": "2026-12-21T21:04:20.263Z",
-      "criticality": "background",
-      "trustLevel": "unverified",
-      "categories": [
-        "ai",
-        "ai-models"
-      ],
-      "tags": [],
-      "impactedProjects": [],
-      "fingerprint": "9833f6aa185fd840",
-      "verificationNote": "non classé : no proposals file was produced"
-    },
-    {
-      "id": "6983acc0237ba70c",
-      "title": "Blog Posts",
-      "summary": "",
-      "sourceUrl": "https://ai.meta.com/blog",
-      "sourceName": "Meta AI Blog",
-      "publishedAt": "2026-12-21T21:04:20.263Z",
-      "collectedAt": "2026-12-21T21:04:20.263Z",
-      "criticality": "background",
-      "trustLevel": "unverified",
-      "categories": [
-        "ai",
-        "ai-models"
-      ],
-      "tags": [],
-      "impactedProjects": [],
-      "fingerprint": "a94244eeb5b7292f",
-      "verificationNote": "non classé : no proposals file was produced"
-    },
-    {
-      "id": "6ab7b7c8c0c1d792",
-      "title": "On-device structured decisions in Google AI Edge Gallery",
-      "summary": "",
-      "sourceUrl": "https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery",
-      "sourceName": "Google Developers Blog",
-      "publishedAt": "2026-12-21T21:04:20.263Z",
-      "collectedAt": "2026-12-21T21:04:20.263Z",
-      "criticality": "background",
-      "trustLevel": "unverified",
-      "categories": [
-        "ai",
-        "ai-models"
-      ],
-      "tags": [],
-      "impactedProjects": [],
-      "fingerprint": "0272dd25894469b3",
-      "verificationNote": "non classé : no proposals file was produced"
-    },
-    {
-      "id": "80ef39dd700d8f47",
-      "title": "Upgrading from TensorFlow Lite to LiteRT for faster, smaller, more capable apps",
-      "summary": "",
-      "sourceUrl": "https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps",
-      "sourceName": "Google Developers Blog",
-      "publishedAt": "2026-12-21T21:04:20.263Z",
-      "collectedAt": "2026-12-21T21:04:20.263Z",
-      "criticality": "background",
-      "trustLevel": "unverified",
-      "categories": [
-        "ai",
-        "ai-models"
-      ],
-      "tags": [],
-      "impactedProjects": [],
-      "fingerprint": "1886270fcb51e0e9",
-      "verificationNote": "non classé : no proposals file was produced"
-    },
-    {
-      "id": "828f8b21ba13074a",
-      "title": "What's new in TensorFlow 2.22",
-      "summary": "",
-      "sourceUrl": "https://developers.googleblog.com/whats-new-in-tensorflow-222",
-      "sourceName": "Google Developers Blog",
-      "publishedAt": "2026-12-21T21:04:20.263Z",
-      "collectedAt": "2026-12-21T21:04:20.263Z",
-      "criticality": "background",
-      "trustLevel": "unverified",
-      "categories": [
-        "ai",
-        "ai-models"
-      ],
-      "tags": [],
-      "impactedProjects": [],
-      "fingerprint": "94538db3e431172a",
-      "verificationNote": "non classé : no proposals file was produced"
-    },
-    {
-      "id": "8a0baafe096365ac",
-      "title": "Host-based card emulation overview",
-      "summary": "",
-      "sourceUrl": "https://developer.android.com/develop/connectivity/nfc/hce",
-      "sourceName": "Android Host Card Emulation",
-      "publishedAt": "2026-12-21T21:04:20.263Z",
-      "collectedAt": "2026-12-21T21:04:20.263Z",
-      "criticality": "background",
-      "trustLevel": "reported",
-      "categories": [
-        "android",
-        "nfc"
-      ],
-      "tags": [],
-      "impactedProjects": [],
-      "fingerprint": "663aabf8d95477ad",
-      "verificationNote": "non classé : no proposals file was produced"
-    },
-    {
-      "id": "8d9559bfafa69532",
-      "title": "Bluetooth Low Energy",
-      "summary": "",
-      "sourceUrl": "https://developer.android.com/develop/connectivity/bluetooth/ble/ble-overview",
-      "sourceName": "Android Bluetooth Low Energy",
-      "publishedAt": "2026-12-21T21:04:20.263Z",
-      "collectedAt": "2026-12-21T21:04:20.263Z",
-      "criticality": "background",
-      "trustLevel": "reported",
-      "categories": [
-        "android",
-        "ble"
-      ],
-      "tags": [],
-      "impactedProjects": [],
-      "fingerprint": "247e36399da319d2",
-      "verificationNote": "non classé : no proposals file was produced"
-    },
-    {
-      "id": "94afa2f61c55db39",
-      "title": "Changelog",
-      "summary": "",
-      "sourceUrl": "https://expo.dev/changelog",
-      "sourceName": "Expo Changelog",
-      "publishedAt": "2026-12-21T21:04:20.263Z",
-      "collectedAt": "2026-12-21T21:04:20.263Z",
-      "criticality": "background",
-      "trustLevel": "reported",
-      "categories": [
-        "react-native",
-        "tooling"
-      ],
-      "tags": [],
-      "impactedProjects": [],
-      "fingerprint": "3a428a94e6ceded2",
-      "verificationNote": "non classé : no proposals file was produced"
-    },
-    {
-      "id": "98736a1f67383b98",
-      "title": "Developer Program Deadlines",
-      "summary": "",
-      "sourceUrl": "https://support.google.com/googleplay/android-developer/answer/9934569",
-      "sourceName": "Play Console Policy Updates",
-      "publishedAt": "2026-12-21T21:04:20.263Z",
-      "collectedAt": "2026-12-21T21:04:20.263Z",
-      "criticality": "background",
-      "trustLevel": "reported",
-      "categories": [
-        "android",
-        "policy"
-      ],
-      "tags": [],
-      "impactedProjects": [],
-      "fingerprint": "c7d433844a2abd00",
-      "verificationNote": "non classé : no proposals file was produced"
-    },
-    {
-      "id": "a056fd2a0f00b05e",
-      "title": "AI on Android",
-      "summary": "",
-      "sourceUrl": "https://developer.android.com/ai",
-      "sourceName": "Android AI Overview",
-      "publishedAt": "2026-12-21T21:04:20.263Z",
-      "collectedAt": "2026-12-21T21:04:20.263Z",
-      "criticality": "background",
-      "trustLevel": "reported",
-      "categories": [
-        "android",
-        "ai",
-        "on-device-ai"
-      ],
-      "tags": [],
-      "impactedProjects": [],
-      "fingerprint": "48e119ebf7efe066",
-      "verificationNote": "non classé : no proposals file was produced"
-    },
-    {
       "id": "a6b8eecf5ad6429d",
       "title": "News",
       "summary": "",
@@ -632,44 +1080,6 @@
       "tags": [],
       "impactedProjects": [],
       "fingerprint": "b2add4bba49a245d",
-      "verificationNote": "non classé : no proposals file was produced"
-    },
-    {
-      "id": "ab3e164de0b762ee",
-      "title": "Apple security releases",
-      "summary": "",
-      "sourceUrl": "https://support.apple.com/en-us/100100",
-      "sourceName": "Apple Security Releases",
-      "publishedAt": "2026-12-21T21:04:20.263Z",
-      "collectedAt": "2026-12-21T21:04:20.263Z",
-      "criticality": "background",
-      "trustLevel": "reported",
-      "categories": [
-        "ios",
-        "os-release"
-      ],
-      "tags": [],
-      "impactedProjects": [],
-      "fingerprint": "e3fe8541d897a0e4",
-      "verificationNote": "non classé : no proposals file was produced"
-    },
-    {
-      "id": "b0e96dfb1724c8a4",
-      "title": "Model deprecations",
-      "summary": "",
-      "sourceUrl": "https://docs.claude.com/en/docs/about-claude/model-deprecations",
-      "sourceName": "Claude Model Deprecations",
-      "publishedAt": "2026-12-21T21:04:20.263Z",
-      "collectedAt": "2026-12-21T21:04:20.263Z",
-      "criticality": "background",
-      "trustLevel": "reported",
-      "categories": [
-        "ai",
-        "ai-models"
-      ],
-      "tags": [],
-      "impactedProjects": [],
-      "fingerprint": "5bc49a8dfbad066c",
       "verificationNote": "non classé : no proposals file was produced"
     },
     {
@@ -709,45 +1119,6 @@
       "tags": [],
       "impactedProjects": [],
       "fingerprint": "4e63b1dae5fb8ef2",
-      "verificationNote": "non classé : no proposals file was produced"
-    },
-    {
-      "id": "cadc7fa9ab3a754c",
-      "title": "Gemini Nano",
-      "summary": "",
-      "sourceUrl": "https://developer.android.com/ai/gemini-nano",
-      "sourceName": "Gemini Nano on Android",
-      "publishedAt": "2026-12-21T21:04:20.263Z",
-      "collectedAt": "2026-12-21T21:04:20.263Z",
-      "criticality": "background",
-      "trustLevel": "reported",
-      "categories": [
-        "android",
-        "ai",
-        "on-device-ai"
-      ],
-      "tags": [],
-      "impactedProjects": [],
-      "fingerprint": "46f4c4b6feb14687",
-      "verificationNote": "non classé : no proposals file was produced"
-    },
-    {
-      "id": "d190af0c213c7f27",
-      "title": "Release Notes",
-      "summary": "",
-      "sourceUrl": "https://developers.google.com/android/guides/releases",
-      "sourceName": "Play Services Releases",
-      "publishedAt": "2026-12-21T21:04:20.263Z",
-      "collectedAt": "2026-12-21T21:04:20.263Z",
-      "criticality": "background",
-      "trustLevel": "reported",
-      "categories": [
-        "android",
-        "tooling"
-      ],
-      "tags": [],
-      "impactedProjects": [],
-      "fingerprint": "63143c02de625287",
       "verificationNote": "non classé : no proposals file was produced"
     },
     {
@@ -795,7 +1166,7 @@
       "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
       "sourceName": "Claude Code Releases",
       "publishedAt": "2026-12-21T19:35:06.000Z",
-      "collectedAt": "2026-12-21T21:04:20.263Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
       "criticality": "background",
       "trustLevel": "unverified",
       "categories": [
@@ -815,7 +1186,7 @@
       "sourceUrl": "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status",
       "sourceName": "GitHub Copilot Changelog",
       "publishedAt": "2026-12-21T18:07:50.000Z",
-      "collectedAt": "2026-12-21T21:04:20.263Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
       "criticality": "background",
       "trustLevel": "unverified",
       "categories": [
@@ -835,7 +1206,7 @@
       "sourceUrl": "https://developer.apple.com/news/releases/release-20261221a",
       "sourceName": "Apple Developer Releases",
       "publishedAt": "2026-12-21T18:00:00.000Z",
-      "collectedAt": "2026-12-21T21:04:20.263Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
       "criticality": "background",
       "trustLevel": "reported",
       "categories": [
@@ -855,7 +1226,7 @@
       "sourceUrl": "https://developer.apple.com/news/releases/release-20261221b",
       "sourceName": "Apple Developer Releases",
       "publishedAt": "2026-12-21T18:00:00.000Z",
-      "collectedAt": "2026-12-21T21:04:20.263Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
       "criticality": "background",
       "trustLevel": "reported",
       "categories": [
@@ -875,7 +1246,7 @@
       "sourceUrl": "https://developer.apple.com/news/releases/release-20261221j",
       "sourceName": "Apple Developer Releases",
       "publishedAt": "2026-12-21T18:00:00.000Z",
-      "collectedAt": "2026-12-21T21:04:20.263Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
       "criticality": "background",
       "trustLevel": "reported",
       "categories": [
@@ -895,7 +1266,7 @@
       "sourceUrl": "https://developer.apple.com/news/releases/release-20261221k",
       "sourceName": "Apple Developer Releases",
       "publishedAt": "2026-12-21T18:00:00.000Z",
-      "collectedAt": "2026-12-21T21:04:20.263Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
       "criticality": "background",
       "trustLevel": "reported",
       "categories": [
@@ -915,7 +1286,7 @@
       "sourceUrl": "https://developer.apple.com/news/releases/release-20261221c",
       "sourceName": "Apple Developer Releases",
       "publishedAt": "2026-12-21T18:00:00.000Z",
-      "collectedAt": "2026-12-21T21:04:20.263Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
       "criticality": "background",
       "trustLevel": "reported",
       "categories": [
@@ -935,7 +1306,7 @@
       "sourceUrl": "https://developer.apple.com/news/releases/release-20261221d",
       "sourceName": "Apple Developer Releases",
       "publishedAt": "2026-12-21T18:00:00.000Z",
-      "collectedAt": "2026-12-21T21:04:20.263Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
       "criticality": "background",
       "trustLevel": "reported",
       "categories": [
@@ -955,7 +1326,7 @@
       "sourceUrl": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
       "sourceName": "GitHub Copilot Changelog",
       "publishedAt": "2026-12-21T14:43:59.000Z",
-      "collectedAt": "2026-12-21T21:04:20.263Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
       "criticality": "background",
       "trustLevel": "unverified",
       "categories": [
@@ -975,7 +1346,7 @@
       "sourceUrl": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion",
       "sourceName": "GitHub Copilot Changelog",
       "publishedAt": "2026-12-21T08:46:08.000Z",
-      "collectedAt": "2026-12-21T21:04:20.263Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
       "criticality": "background",
       "trustLevel": "unverified",
       "categories": [
@@ -1225,7 +1596,7 @@
       "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
       "sourceName": "Claude Code Releases",
       "publishedAt": "2026-12-18T20:34:55.000Z",
-      "collectedAt": "2026-12-21T21:04:20.263Z",
+      "collectedAt": "2026-12-22T19:20:50.233Z",
       "criticality": "background",
       "trustLevel": "unverified",
       "categories": [
