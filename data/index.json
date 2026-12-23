@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T19:21:00.717Z",
+  "generatedAt": "2026-12-23T09:29:21.101Z",
   "months": [
     {
       "month": "2026-08",
@@ -23,17 +23,17 @@
     },
     {
       "month": "2026-12",
-      "itemCount": 360,
-      "blockingCount": 0
+      "itemCount": 368,
+      "blockingCount": 3
     }
   ],
   "counts": {
-    "total": 1090,
-    "blocking": 20,
-    "impacting": 85,
-    "background": 985,
-    "unverified": 574
+    "total": 1098,
+    "blocking": 23,
+    "impacting": 91,
+    "background": 984,
+    "unverified": 579
   },
   "feedCount": 50,
-  "lastCollectedAt": "2026-12-22T19:20:50.233Z"
+  "lastCollectedAt": "2026-12-23T09:27:46.108Z"
 }
