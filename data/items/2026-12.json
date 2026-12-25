@@ -1,7 +1,371 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-24T18:45:17.136Z",
+  "updatedAt": "2026-12-25T18:44:15.726Z",
   "items": [
+    {
+      "id": "1787b74b6f91d912",
+      "title": "News",
+      "summary": "",
+      "sourceUrl": "https://www.anthropic.com/news",
+      "sourceName": "Anthropic News",
+      "publishedAt": "2026-12-25T18:44:11.788Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
+      "criticality": "background",
+      "trustLevel": "unverified",
+      "categories": [
+        "ai",
+        "ai-models"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "382cb343921b04f8",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "2ff13218ada9b21b",
+      "title": "Behavior changes: all apps — 17",
+      "summary": "",
+      "sourceUrl": "https://developer.android.com/about/versions/17/behavior-changes-all",
+      "sourceName": "Android Behavior Changes",
+      "publishedAt": "2026-12-25T18:44:11.788Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
+      "criticality": "background",
+      "trustLevel": "reported",
+      "categories": [
+        "android",
+        "os-release",
+        "background"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "fb2026afdfd4e7be",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "3f39244ebdd2554e",
+      "title": "Android Studio Rabbit 3",
+      "summary": "",
+      "sourceUrl": "https://developer.android.com/studio/releases",
+      "sourceName": "Android Studio Releases",
+      "publishedAt": "2026-12-25T18:44:11.788Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
+      "criticality": "background",
+      "trustLevel": "reported",
+      "categories": [
+        "android",
+        "tooling"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "9b916a3b02c52858",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "5549e5fad9f12c5d",
+      "title": "Release notes - Gemini API",
+      "summary": "",
+      "sourceUrl": "https://ai.google.dev/gemini-api/docs/changelog",
+      "sourceName": "Gemini API Release Notes",
+      "publishedAt": "2026-12-25T18:44:11.788Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
+      "criticality": "background",
+      "trustLevel": "reported",
+      "categories": [
+        "ai",
+        "ai-models"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "8beb0b67eb4a994a",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "6fa5bc4a66d5f5db",
+      "title": "New features and behavior changes — 18",
+      "summary": "",
+      "sourceUrl": "https://developer.android.com/about/versions/18/features",
+      "sourceName": "Android Platform Features",
+      "publishedAt": "2026-12-25T18:44:11.788Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
+      "criticality": "background",
+      "trustLevel": "reported",
+      "categories": [
+        "android",
+        "os-release"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "640ff3df3fa9bf00",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "8fe119aeb1af0a93",
+      "title": "Evaluating sandbox agents with Harbor on Gemini platform",
+      "summary": "",
+      "sourceUrl": "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform",
+      "sourceName": "Google Developers Blog",
+      "publishedAt": "2026-12-25T18:44:11.788Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
+      "criticality": "background",
+      "trustLevel": "unverified",
+      "categories": [
+        "ai",
+        "ai-models"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "938fea1d7415e7eb",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "94feb7e73462f246",
+      "title": "Meet Google Play's target API level requirement",
+      "summary": "",
+      "sourceUrl": "https://developer.android.com/google/play/requirements/target-sdk",
+      "sourceName": "Android Target API Level Requirements",
+      "publishedAt": "2026-12-25T18:44:11.788Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
+      "criticality": "background",
+      "trustLevel": "reported",
+      "categories": [
+        "android",
+        "policy",
+        "background"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "bce2668c1e7aa0bf",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "9a29a09afaf408cd",
+      "title": "The Engineering team builds the infrastructure that makes Claude reliable and trustworthy. We translate our research into production systems, and share what we",
+      "summary": "",
+      "sourceUrl": "https://www.anthropic.com/engineering",
+      "sourceName": "Anthropic Engineering",
+      "publishedAt": "2026-12-25T18:44:11.788Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
+      "criticality": "background",
+      "trustLevel": "unverified",
+      "categories": [
+        "ai",
+        "ai-models"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "bd2ad267c87f4faf",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "ae6e90ac8d92d7d9",
+      "title": "Features and APIs — 17",
+      "summary": "",
+      "sourceUrl": "https://developer.android.com/about/versions/17/features",
+      "sourceName": "Android Platform Features",
+      "publishedAt": "2026-12-25T18:44:11.788Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
+      "criticality": "background",
+      "trustLevel": "reported",
+      "categories": [
+        "android",
+        "os-release"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "8d4af81a047cd3f1",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "c862b2eec944c0fb",
+      "title": "Declare AI agent workloads once and run them from your laptop to Kubernetes with AX",
+      "summary": "",
+      "sourceUrl": "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax",
+      "sourceName": "Google Developers Blog",
+      "publishedAt": "2026-12-25T18:44:11.788Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
+      "criticality": "background",
+      "trustLevel": "unverified",
+      "categories": [
+        "ai",
+        "ai-models"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "a53601fc1dab0599",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "cd3bb5caa6885341",
+      "title": "Beyond the chat window: Calling Gemini Enterprise agents with A2A",
+      "summary": "",
+      "sourceUrl": "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a",
+      "sourceName": "Google Developers Blog",
+      "publishedAt": "2026-12-25T18:44:11.788Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
+      "criticality": "background",
+      "trustLevel": "unverified",
+      "categories": [
+        "ai",
+        "ai-models"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "0626fb294517a260",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "d38e120c4ddd0af9",
+      "title": "Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog",
+      "summary": "",
+      "sourceUrl": "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog",
+      "sourceName": "Google Developers Blog",
+      "publishedAt": "2026-12-25T18:44:11.788Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
+      "criticality": "background",
+      "trustLevel": "unverified",
+      "categories": [
+        "ai",
+        "ai-models"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "42cdba63415150c5",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "d5c868885dc14c02",
+      "title": "Using decision models with A2UI",
+      "summary": "",
+      "sourceUrl": "https://developers.googleblog.com/using-decision-models-with-a2ui",
+      "sourceName": "Google Developers Blog",
+      "publishedAt": "2026-12-25T18:44:11.788Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
+      "criticality": "background",
+      "trustLevel": "unverified",
+      "categories": [
+        "ai",
+        "ai-models"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "95629abe08ad1177",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "d7417a9d3d0c707f",
+      "title": "Go agentic across robotics domains with Gemini Helium and Google Antigravity",
+      "summary": "",
+      "sourceUrl": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity",
+      "sourceName": "Google Developers Blog",
+      "publishedAt": "2026-12-25T18:44:11.788Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
+      "criticality": "background",
+      "trustLevel": "unverified",
+      "categories": [
+        "ai",
+        "ai-models"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "9ff725efe98a74c3",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "df5ba86363086d65",
+      "title": "Host-based card emulation overview",
+      "summary": "",
+      "sourceUrl": "https://developer.android.com/develop/connectivity/nfc/hce",
+      "sourceName": "Android Host Card Emulation",
+      "publishedAt": "2026-12-25T18:44:11.788Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
+      "criticality": "background",
+      "trustLevel": "reported",
+      "categories": [
+        "android",
+        "nfc"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "1304eee61cfae624",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "dfe129b34b8ed966",
+      "title": "Securing machine-to-machine access to Gemini Enterprise agents",
+      "summary": "",
+      "sourceUrl": "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents",
+      "sourceName": "Google Developers Blog",
+      "publishedAt": "2026-12-25T18:44:11.788Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
+      "criticality": "background",
+      "trustLevel": "unverified",
+      "categories": [
+        "ai",
+        "ai-models"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "93a65f9cb7b490a0",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "e7fba960c51a2195",
+      "title": "Tuning evaluation metrics to your agent's domain",
+      "summary": "",
+      "sourceUrl": "https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain",
+      "sourceName": "Google Developers Blog",
+      "publishedAt": "2026-12-25T18:44:11.788Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
+      "criticality": "background",
+      "trustLevel": "unverified",
+      "categories": [
+        "ai",
+        "ai-models"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "3bdd22823ee1bf70",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "f12a1745bcbf66d5",
+      "title": "iPhone",
+      "summary": "",
+      "sourceUrl": "https://www.apple.com/iphone",
+      "sourceName": "Apple iPhone Lineup",
+      "publishedAt": "2026-12-25T18:44:11.788Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
+      "criticality": "background",
+      "trustLevel": "unverified",
+      "categories": [
+        "ios",
+        "hardware"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "a8a6191ec390f6ba",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "dd9edaaf9449f4f9",
+      "title": "Automations cron trigger and more in Copilot for JetBrains",
+      "summary": "",
+      "sourceUrl": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains",
+      "sourceName": "GitHub Copilot Changelog",
+      "publishedAt": "2026-12-24T19:35:18.000Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
+      "criticality": "background",
+      "trustLevel": "unverified",
+      "categories": [
+        "ai",
+        "ai-models",
+        "tooling"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "23504903c135feee",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
     {
       "id": "1211fdb46b5bd7f7",
       "title": "Behavior changes: all apps — 17",
@@ -20,25 +384,6 @@
       "tags": [],
       "impactedProjects": [],
       "fingerprint": "aef2d2f9d92996bf",
-      "verificationNote": "non classé : no proposals file was produced"
-    },
-    {
-      "id": "5549e5fad9f12c5d",
-      "title": "Release notes - Gemini API",
-      "summary": "",
-      "sourceUrl": "https://ai.google.dev/gemini-api/docs/changelog",
-      "sourceName": "Gemini API Release Notes",
-      "publishedAt": "2026-12-24T18:45:12.874Z",
-      "collectedAt": "2026-12-24T18:45:12.874Z",
-      "criticality": "background",
-      "trustLevel": "reported",
-      "categories": [
-        "ai",
-        "ai-models"
-      ],
-      "tags": [],
-      "impactedProjects": [],
-      "fingerprint": "8beb0b67eb4a994a",
       "verificationNote": "non classé : no proposals file was produced"
     },
     {
@@ -61,177 +406,6 @@
       "verificationNote": "non classé : no proposals file was produced"
     },
     {
-      "id": "8fe119aeb1af0a93",
-      "title": "Evaluating sandbox agents with Harbor on Gemini platform",
-      "summary": "",
-      "sourceUrl": "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform",
-      "sourceName": "Google Developers Blog",
-      "publishedAt": "2026-12-24T18:45:12.874Z",
-      "collectedAt": "2026-12-24T18:45:12.874Z",
-      "criticality": "background",
-      "trustLevel": "unverified",
-      "categories": [
-        "ai",
-        "ai-models"
-      ],
-      "tags": [],
-      "impactedProjects": [],
-      "fingerprint": "97ffe1fad3004b97",
-      "verificationNote": "non classé : no proposals file was produced"
-    },
-    {
-      "id": "9a29a09afaf408cd",
-      "title": "The Engineering team builds the infrastructure that makes Claude reliable and trustworthy. We translate our research into production systems, and share what we",
-      "summary": "",
-      "sourceUrl": "https://www.anthropic.com/engineering",
-      "sourceName": "Anthropic Engineering",
-      "publishedAt": "2026-12-24T18:45:12.874Z",
-      "collectedAt": "2026-12-24T18:45:12.874Z",
-      "criticality": "background",
-      "trustLevel": "unverified",
-      "categories": [
-        "ai",
-        "ai-models"
-      ],
-      "tags": [],
-      "impactedProjects": [],
-      "fingerprint": "bd2ad267c87f4faf",
-      "verificationNote": "non classé : no proposals file was produced"
-    },
-    {
-      "id": "c862b2eec944c0fb",
-      "title": "Declare AI agent workloads once and run them from your laptop to Kubernetes with AX",
-      "summary": "",
-      "sourceUrl": "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax",
-      "sourceName": "Google Developers Blog",
-      "publishedAt": "2026-12-24T18:45:12.874Z",
-      "collectedAt": "2026-12-24T18:45:12.874Z",
-      "criticality": "background",
-      "trustLevel": "unverified",
-      "categories": [
-        "ai",
-        "ai-models"
-      ],
-      "tags": [],
-      "impactedProjects": [],
-      "fingerprint": "15f6d4ce1bfb0cb7",
-      "verificationNote": "non classé : no proposals file was produced"
-    },
-    {
-      "id": "cd3bb5caa6885341",
-      "title": "Beyond the chat window: Calling Gemini Enterprise agents with A2A",
-      "summary": "",
-      "sourceUrl": "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a",
-      "sourceName": "Google Developers Blog",
-      "publishedAt": "2026-12-24T18:45:12.874Z",
-      "collectedAt": "2026-12-24T18:45:12.874Z",
-      "criticality": "background",
-      "trustLevel": "unverified",
-      "categories": [
-        "ai",
-        "ai-models"
-      ],
-      "tags": [],
-      "impactedProjects": [],
-      "fingerprint": "f229ed99575705d4",
-      "verificationNote": "non classé : no proposals file was produced"
-    },
-    {
-      "id": "d38e120c4ddd0af9",
-      "title": "Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog",
-      "summary": "",
-      "sourceUrl": "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog",
-      "sourceName": "Google Developers Blog",
-      "publishedAt": "2026-12-24T18:45:12.874Z",
-      "collectedAt": "2026-12-24T18:45:12.874Z",
-      "criticality": "background",
-      "trustLevel": "unverified",
-      "categories": [
-        "ai",
-        "ai-models"
-      ],
-      "tags": [],
-      "impactedProjects": [],
-      "fingerprint": "c84341098cac802e",
-      "verificationNote": "non classé : no proposals file was produced"
-    },
-    {
-      "id": "d5c868885dc14c02",
-      "title": "Using decision models with A2UI",
-      "summary": "",
-      "sourceUrl": "https://developers.googleblog.com/using-decision-models-with-a2ui",
-      "sourceName": "Google Developers Blog",
-      "publishedAt": "2026-12-24T18:45:12.874Z",
-      "collectedAt": "2026-12-24T18:45:12.874Z",
-      "criticality": "background",
-      "trustLevel": "unverified",
-      "categories": [
-        "ai",
-        "ai-models"
-      ],
-      "tags": [],
-      "impactedProjects": [],
-      "fingerprint": "7eb128508ed6006f",
-      "verificationNote": "non classé : no proposals file was produced"
-    },
-    {
-      "id": "d7417a9d3d0c707f",
-      "title": "Go agentic across robotics domains with Gemini Helium and Google Antigravity",
-      "summary": "",
-      "sourceUrl": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity",
-      "sourceName": "Google Developers Blog",
-      "publishedAt": "2026-12-24T18:45:12.874Z",
-      "collectedAt": "2026-12-24T18:45:12.874Z",
-      "criticality": "background",
-      "trustLevel": "unverified",
-      "categories": [
-        "ai",
-        "ai-models"
-      ],
-      "tags": [],
-      "impactedProjects": [],
-      "fingerprint": "1a33be68cd5ac6fc",
-      "verificationNote": "non classé : no proposals file was produced"
-    },
-    {
-      "id": "df5ba86363086d65",
-      "title": "Host-based card emulation overview",
-      "summary": "",
-      "sourceUrl": "https://developer.android.com/develop/connectivity/nfc/hce",
-      "sourceName": "Android Host Card Emulation",
-      "publishedAt": "2026-12-24T18:45:12.874Z",
-      "collectedAt": "2026-12-24T18:45:12.874Z",
-      "criticality": "background",
-      "trustLevel": "reported",
-      "categories": [
-        "android",
-        "nfc"
-      ],
-      "tags": [],
-      "impactedProjects": [],
-      "fingerprint": "1304eee61cfae624",
-      "verificationNote": "non classé : no proposals file was produced"
-    },
-    {
-      "id": "dfe129b34b8ed966",
-      "title": "Securing machine-to-machine access to Gemini Enterprise agents",
-      "summary": "",
-      "sourceUrl": "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents",
-      "sourceName": "Google Developers Blog",
-      "publishedAt": "2026-12-24T18:45:12.874Z",
-      "collectedAt": "2026-12-24T18:45:12.874Z",
-      "criticality": "background",
-      "trustLevel": "unverified",
-      "categories": [
-        "ai",
-        "ai-models"
-      ],
-      "tags": [],
-      "impactedProjects": [],
-      "fingerprint": "6eb684567d7ed0f6",
-      "verificationNote": "non classé : no proposals file was produced"
-    },
-    {
       "id": "e16f2758cb0fc330",
       "title": "Features and APIs — 17",
       "summary": "",
@@ -251,32 +425,13 @@
       "verificationNote": "non classé : no proposals file was produced"
     },
     {
-      "id": "e7fba960c51a2195",
-      "title": "Tuning evaluation metrics to your agent's domain",
-      "summary": "",
-      "sourceUrl": "https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain",
-      "sourceName": "Google Developers Blog",
-      "publishedAt": "2026-12-24T18:45:12.874Z",
-      "collectedAt": "2026-12-24T18:45:12.874Z",
-      "criticality": "background",
-      "trustLevel": "unverified",
-      "categories": [
-        "ai",
-        "ai-models"
-      ],
-      "tags": [],
-      "impactedProjects": [],
-      "fingerprint": "c411d9aec23415c5",
-      "verificationNote": "non classé : no proposals file was produced"
-    },
-    {
       "id": "cf480c31f40ebb28",
       "title": "v2.1.358",
       "summary": "",
       "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
       "sourceName": "Claude Code Releases",
       "publishedAt": "2026-12-24T03:55:01.000Z",
-      "collectedAt": "2026-12-24T18:45:12.874Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
       "criticality": "background",
       "trustLevel": "unverified",
       "categories": [
@@ -296,7 +451,7 @@
       "sourceUrl": "https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors",
       "sourceName": "GitHub Copilot Changelog",
       "publishedAt": "2026-12-23T18:35:45.000Z",
-      "collectedAt": "2026-12-24T18:45:12.874Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
       "criticality": "background",
       "trustLevel": "unverified",
       "categories": [
@@ -316,7 +471,7 @@
       "sourceUrl": "https://developer.apple.com/news/age-assurance-frameworks-and-updates",
       "sourceName": "Apple Developer News",
       "publishedAt": "2026-12-23T17:00:45.000Z",
-      "collectedAt": "2026-12-24T18:45:12.874Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
       "criticality": "background",
       "trustLevel": "reported",
       "categories": [
@@ -2010,7 +2165,7 @@
       "sourceUrl": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
       "sourceName": "GitHub Copilot Changelog",
       "publishedAt": "2026-12-21T14:43:59.000Z",
-      "collectedAt": "2026-12-24T18:45:12.874Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
       "criticality": "background",
       "trustLevel": "unverified",
       "categories": [
@@ -2030,7 +2185,7 @@
       "sourceUrl": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion",
       "sourceName": "GitHub Copilot Changelog",
       "publishedAt": "2026-12-21T08:46:08.000Z",
-      "collectedAt": "2026-12-24T18:45:12.874Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
       "criticality": "background",
       "trustLevel": "unverified",
       "categories": [
@@ -2280,7 +2435,7 @@
       "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
       "sourceName": "Claude Code Releases",
       "publishedAt": "2026-12-18T20:34:55.000Z",
-      "collectedAt": "2026-12-24T18:45:12.874Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
       "criticality": "background",
       "trustLevel": "unverified",
       "categories": [
@@ -2300,7 +2455,7 @@
       "sourceUrl": "https://developer.apple.com/news?id=35iax50x",
       "sourceName": "Apple Developer News",
       "publishedAt": "2026-12-18T20:00:07.000Z",
-      "collectedAt": "2026-12-24T18:45:12.874Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
       "criticality": "background",
       "trustLevel": "reported",
       "categories": [
@@ -2319,7 +2474,7 @@
       "sourceUrl": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
       "sourceName": "GitHub Copilot Changelog",
       "publishedAt": "2026-12-18T19:18:01.000Z",
-      "collectedAt": "2026-12-24T18:45:12.874Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
       "criticality": "background",
       "trustLevel": "unverified",
       "categories": [
@@ -2516,7 +2671,7 @@
       "sourceUrl": "https://machinelearning.apple.com/research/scaling-laws-speech-models",
       "sourceName": "Apple Machine Learning Research",
       "publishedAt": "2026-12-18T00:00:00.000Z",
-      "collectedAt": "2026-12-24T18:45:12.874Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
       "criticality": "background",
       "trustLevel": "unverified",
       "categories": [
@@ -2535,7 +2690,7 @@
       "sourceUrl": "https://github.com/microsoft/TypeScript/releases/tag/vscode-typescript%2Fv1.1.0",
       "sourceName": "TypeScript Releases",
       "publishedAt": "2026-12-17T23:00:55.000Z",
-      "collectedAt": "2026-12-24T18:45:12.874Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
       "criticality": "background",
       "trustLevel": "reported",
       "categories": [
@@ -2573,7 +2728,7 @@
       "sourceUrl": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1",
       "sourceName": "TypeScript Dev Blog",
       "publishedAt": "2026-12-17T21:19:39.000Z",
-      "collectedAt": "2026-12-24T18:45:12.874Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
       "criticality": "background",
       "trustLevel": "reported",
       "categories": [
@@ -2591,7 +2746,7 @@
       "sourceUrl": "https://github.com/microsoft/TypeScript/releases/tag/v7.1.2",
       "sourceName": "TypeScript Releases",
       "publishedAt": "2026-12-17T21:14:21.000Z",
-      "collectedAt": "2026-12-24T18:45:12.874Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
       "criticality": "background",
       "trustLevel": "reported",
       "categories": [
@@ -2629,7 +2784,7 @@
       "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
       "sourceName": "Claude Code Releases",
       "publishedAt": "2026-12-17T18:35:15.000Z",
-      "collectedAt": "2026-12-24T18:45:12.874Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
       "criticality": "background",
       "trustLevel": "unverified",
       "categories": [
@@ -2842,7 +2997,7 @@
       "sourceUrl": "https://github.com/software-mansion/react-native-executorch/releases/tag/v1.0.4-libs",
       "sourceName": "React Native ExecuTorch Releases",
       "publishedAt": "2026-12-17T16:09:49.000Z",
-      "collectedAt": "2026-12-24T18:45:12.874Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
       "criticality": "background",
       "trustLevel": "reported",
       "categories": [
@@ -2862,7 +3017,7 @@
       "sourceUrl": "https://www.apple.com/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv",
       "sourceName": "Apple Newsroom",
       "publishedAt": "2026-12-17T14:59:13.771Z",
-      "collectedAt": "2026-12-24T18:45:12.874Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
       "criticality": "background",
       "trustLevel": "unverified",
       "categories": [
@@ -2881,7 +3036,7 @@
       "sourceUrl": "https://github.com/software-mansion/react-native-executorch/releases/tag/v1.0.3-libs",
       "sourceName": "React Native ExecuTorch Releases",
       "publishedAt": "2026-12-17T11:26:03.000Z",
-      "collectedAt": "2026-12-24T18:45:12.874Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
       "criticality": "background",
       "trustLevel": "reported",
       "categories": [
@@ -2921,7 +3076,7 @@
       "sourceUrl": "https://machinelearning.apple.com/research/relevance-gated-personalization",
       "sourceName": "Apple Machine Learning Research",
       "publishedAt": "2026-12-17T00:00:00.000Z",
-      "collectedAt": "2026-12-24T18:45:12.874Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
       "criticality": "background",
       "trustLevel": "unverified",
       "categories": [
@@ -2940,7 +3095,7 @@
       "sourceUrl": "https://developer.android.com/blog/posts/time-based-garbage-collection-triggering",
       "sourceName": "Android Developers Blog",
       "publishedAt": "2026-12-17T00:00:00.000Z",
-      "collectedAt": "2026-12-24T18:45:12.874Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
       "criticality": "background",
       "trustLevel": "reported",
       "categories": [
@@ -2959,7 +3114,7 @@
       "sourceUrl": "https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026",
       "sourceName": "Android Developers Blog",
       "publishedAt": "2026-12-17T00:00:00.000Z",
-      "collectedAt": "2026-12-24T18:45:12.874Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
       "criticality": "background",
       "trustLevel": "reported",
       "categories": [
@@ -2978,7 +3133,7 @@
       "sourceUrl": "https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding",
       "sourceName": "Apple Machine Learning Research",
       "publishedAt": "2026-12-17T00:00:00.000Z",
-      "collectedAt": "2026-12-24T18:45:12.874Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
       "criticality": "background",
       "trustLevel": "unverified",
       "categories": [
@@ -2997,7 +3152,7 @@
       "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
       "sourceName": "Claude Code Releases",
       "publishedAt": "2026-12-16T23:15:14.000Z",
-      "collectedAt": "2026-12-24T18:45:12.874Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
       "criticality": "background",
       "trustLevel": "unverified",
       "categories": [
@@ -3287,7 +3442,7 @@
       "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
       "sourceName": "Claude Code Releases",
       "publishedAt": "2026-12-16T19:45:09.000Z",
-      "collectedAt": "2026-12-24T18:45:12.874Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
       "criticality": "background",
       "trustLevel": "unverified",
       "categories": [
@@ -3327,7 +3482,7 @@
       "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
       "sourceName": "Claude Code Releases",
       "publishedAt": "2026-12-16T18:15:07.000Z",
-      "collectedAt": "2026-12-24T18:45:12.874Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
       "criticality": "background",
       "trustLevel": "unverified",
       "categories": [
@@ -3407,7 +3562,7 @@
       "sourceUrl": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory",
       "sourceName": "Apple Newsroom",
       "publishedAt": "2026-12-16T14:15:02.969Z",
-      "collectedAt": "2026-12-24T18:45:12.874Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
       "criticality": "background",
       "trustLevel": "unverified",
       "categories": [
@@ -3426,7 +3581,7 @@
       "sourceUrl": "https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today",
       "sourceName": "Apple Newsroom",
       "publishedAt": "2026-12-16T13:59:05.309Z",
-      "collectedAt": "2026-12-24T18:45:12.874Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
       "criticality": "background",
       "trustLevel": "unverified",
       "categories": [
@@ -3465,7 +3620,7 @@
       "sourceUrl": "https://github.com/software-mansion/react-native-executorch/releases/tag/v1.0.2-libs",
       "sourceName": "React Native ExecuTorch Releases",
       "publishedAt": "2026-12-16T09:14:13.000Z",
-      "collectedAt": "2026-12-24T18:45:12.874Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
       "criticality": "background",
       "trustLevel": "reported",
       "categories": [
@@ -3620,7 +3775,7 @@
       "sourceUrl": "https://machinelearning.apple.com/research/photopeel-layer-decomposition",
       "sourceName": "Apple Machine Learning Research",
       "publishedAt": "2026-12-16T00:00:00.000Z",
-      "collectedAt": "2026-12-24T18:45:12.874Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
       "criticality": "background",
       "trustLevel": "unverified",
       "categories": [
@@ -3639,7 +3794,7 @@
       "sourceUrl": "https://developer.android.com/blog/posts/notes-from-google-play-2026",
       "sourceName": "Android Developers Blog",
       "publishedAt": "2026-12-16T00:00:00.000Z",
-      "collectedAt": "2026-12-24T18:45:12.874Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
       "criticality": "background",
       "trustLevel": "reported",
       "categories": [
@@ -3758,7 +3913,7 @@
       "sourceUrl": "https://developer.apple.com/news/get-ready-with-latest-beta-27-4",
       "sourceName": "Apple Developer News",
       "publishedAt": "2026-12-15T18:00:13.000Z",
-      "collectedAt": "2026-12-24T18:45:12.874Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
       "criticality": "background",
       "trustLevel": "reported",
       "categories": [
@@ -3777,7 +3932,7 @@
       "sourceUrl": "https://developer.apple.com/news/releases/release-20261215e",
       "sourceName": "Apple Developer Releases",
       "publishedAt": "2026-12-15T18:00:00.000Z",
-      "collectedAt": "2026-12-24T18:45:12.874Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
       "criticality": "background",
       "trustLevel": "reported",
       "categories": [
@@ -3797,7 +3952,7 @@
       "sourceUrl": "https://developer.apple.com/news/releases/release-20261215f",
       "sourceName": "Apple Developer Releases",
       "publishedAt": "2026-12-15T18:00:00.000Z",
-      "collectedAt": "2026-12-24T18:45:12.874Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
       "criticality": "background",
       "trustLevel": "reported",
       "categories": [
@@ -3897,7 +4052,7 @@
       "sourceUrl": "https://www.apple.com/newsroom/2026/12/apple-music-introduces-selfie-sing",
       "sourceName": "Apple Newsroom",
       "publishedAt": "2026-12-15T14:59:07.243Z",
-      "collectedAt": "2026-12-24T18:45:12.874Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
       "criticality": "background",
       "trustLevel": "unverified",
       "categories": [
@@ -3916,7 +4071,7 @@
       "sourceUrl": "https://github.com/react/react-native/releases/tag/v0.89.1",
       "sourceName": "React Native Releases",
       "publishedAt": "2026-12-15T13:50:27.000Z",
-      "collectedAt": "2026-12-24T18:45:12.874Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
       "criticality": "background",
       "trustLevel": "unverified",
       "categories": [
@@ -3934,7 +4089,7 @@
       "sourceUrl": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston",
       "sourceName": "Apple Newsroom",
       "publishedAt": "2026-12-15T12:00:05.709Z",
-      "collectedAt": "2026-12-24T18:45:12.874Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
       "criticality": "background",
       "trustLevel": "unverified",
       "categories": [
@@ -3953,7 +4108,7 @@
       "sourceUrl": "https://github.com/react/react-native/releases/tag/latest",
       "sourceName": "React Native Releases",
       "publishedAt": "2026-12-15T11:13:09.000Z",
-      "collectedAt": "2026-12-24T18:45:12.874Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
       "criticality": "background",
       "trustLevel": "unverified",
       "categories": [
@@ -4120,25 +4275,6 @@
       "verificationNote": "non classé : no proposals file was produced"
     },
     {
-      "id": "f12a1745bcbf66d5",
-      "title": "iPhone",
-      "summary": "",
-      "sourceUrl": "https://www.apple.com/iphone",
-      "sourceName": "Apple iPhone Lineup",
-      "publishedAt": "2026-12-15T10:04:58.156Z",
-      "collectedAt": "2026-12-15T10:04:58.156Z",
-      "criticality": "background",
-      "trustLevel": "unverified",
-      "categories": [
-        "ios",
-        "hardware"
-      ],
-      "tags": [],
-      "impactedProjects": [],
-      "fingerprint": "a8a6191ec390f6ba",
-      "verificationNote": "non classé : no proposals file was produced"
-    },
-    {
       "id": "feebb1119554151b",
       "title": "Deprecations",
       "summary": "",
@@ -4164,7 +4300,7 @@
       "sourceUrl": "https://developer.android.com/blog/posts/android-cli-skills-compose-previews-crashlytics-profiling",
       "sourceName": "Android Developers Blog",
       "publishedAt": "2026-12-15T00:00:00.000Z",
-      "collectedAt": "2026-12-24T18:45:12.874Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
       "criticality": "background",
       "trustLevel": "reported",
       "categories": [
@@ -4183,7 +4319,7 @@
       "sourceUrl": "https://developer.android.com/blog/posts/jetpack-compose-performance-skill-ai-agent",
       "sourceName": "Android Developers Blog",
       "publishedAt": "2026-12-15T00:00:00.000Z",
-      "collectedAt": "2026-12-24T18:45:12.874Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
       "criticality": "background",
       "trustLevel": "reported",
       "categories": [
@@ -4202,7 +4338,7 @@
       "sourceUrl": "https://developer.android.com/blog/posts/androidx-biometric-libraries-jetpack-compose-android",
       "sourceName": "Android Developers Blog",
       "publishedAt": "2026-12-15T00:00:00.000Z",
-      "collectedAt": "2026-12-24T18:45:12.874Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
       "criticality": "background",
       "trustLevel": "reported",
       "categories": [
@@ -4281,7 +4417,7 @@
       "sourceUrl": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates",
       "sourceName": "Apple Newsroom",
       "publishedAt": "2026-12-14T18:17:32.169Z",
-      "collectedAt": "2026-12-24T18:45:12.874Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
       "criticality": "background",
       "trustLevel": "unverified",
       "categories": [
@@ -4300,7 +4436,7 @@
       "sourceUrl": "https://www.apple.com/newsroom/2026/12/things-to-try-with-siri-ai",
       "sourceName": "Apple Newsroom",
       "publishedAt": "2026-12-14T18:16:52.273Z",
-      "collectedAt": "2026-12-24T18:45:12.874Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
       "criticality": "background",
       "trustLevel": "unverified",
       "categories": [
@@ -4319,7 +4455,7 @@
       "sourceUrl": "https://www.apple.com/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available",
       "sourceName": "Apple Newsroom",
       "publishedAt": "2026-12-14T18:16:05.552Z",
-      "collectedAt": "2026-12-24T18:45:12.874Z",
+      "collectedAt": "2026-12-25T18:44:11.788Z",
       "criticality": "background",
       "trustLevel": "unverified",
       "categories": [
