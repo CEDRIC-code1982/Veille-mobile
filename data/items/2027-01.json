@@ -1,0 +1,369 @@
+{
+  "month": "2027-01",
+  "updatedAt": "2027-01-01T19:53:15.220Z",
+  "items": [
+    {
+      "id": "2ff13218ada9b21b",
+      "title": "Behavior changes: all apps — 17",
+      "summary": "",
+      "sourceUrl": "https://developer.android.com/about/versions/17/behavior-changes-all",
+      "sourceName": "Android Behavior Changes",
+      "publishedAt": "2027-01-01T19:53:09.798Z",
+      "collectedAt": "2027-01-01T19:53:09.798Z",
+      "criticality": "background",
+      "trustLevel": "reported",
+      "categories": [
+        "android",
+        "os-release",
+        "background"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "fb2026afdfd4e7be",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "3b0bab0d25b67e1d",
+      "title": "News",
+      "summary": "",
+      "sourceUrl": "https://www.anthropic.com/news",
+      "sourceName": "Anthropic News",
+      "publishedAt": "2027-01-01T19:53:09.798Z",
+      "collectedAt": "2027-01-01T19:53:09.798Z",
+      "criticality": "background",
+      "trustLevel": "unverified",
+      "categories": [
+        "ai",
+        "ai-models"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "a6331c4833adea9e",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "472bc720c6735bbc",
+      "title": "Android Studio Rabbit 3",
+      "summary": "",
+      "sourceUrl": "https://developer.android.com/studio/releases",
+      "sourceName": "Android Studio Releases",
+      "publishedAt": "2027-01-01T19:53:09.798Z",
+      "collectedAt": "2027-01-01T19:53:09.798Z",
+      "criticality": "background",
+      "trustLevel": "reported",
+      "categories": [
+        "android",
+        "tooling"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "12ac15f7c4742bae",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "5549e5fad9f12c5d",
+      "title": "Release notes - Gemini API",
+      "summary": "",
+      "sourceUrl": "https://ai.google.dev/gemini-api/docs/changelog",
+      "sourceName": "Gemini API Release Notes",
+      "publishedAt": "2027-01-01T19:53:09.798Z",
+      "collectedAt": "2027-01-01T19:53:09.798Z",
+      "criticality": "background",
+      "trustLevel": "reported",
+      "categories": [
+        "ai",
+        "ai-models"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "8beb0b67eb4a994a",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "6fa5bc4a66d5f5db",
+      "title": "New features and behavior changes — 18",
+      "summary": "",
+      "sourceUrl": "https://developer.android.com/about/versions/18/features",
+      "sourceName": "Android Platform Features",
+      "publishedAt": "2027-01-01T19:53:09.798Z",
+      "collectedAt": "2027-01-01T19:53:09.798Z",
+      "criticality": "background",
+      "trustLevel": "reported",
+      "categories": [
+        "android",
+        "os-release"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "640ff3df3fa9bf00",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "8fe119aeb1af0a93",
+      "title": "Evaluating sandbox agents with Harbor on Gemini platform",
+      "summary": "",
+      "sourceUrl": "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform",
+      "sourceName": "Google Developers Blog",
+      "publishedAt": "2027-01-01T19:53:09.798Z",
+      "collectedAt": "2027-01-01T19:53:09.798Z",
+      "criticality": "background",
+      "trustLevel": "unverified",
+      "categories": [
+        "ai",
+        "ai-models"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "049fa221f43dfc34",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "94feb7e73462f246",
+      "title": "Meet Google Play's target API level requirement",
+      "summary": "",
+      "sourceUrl": "https://developer.android.com/google/play/requirements/target-sdk",
+      "sourceName": "Android Target API Level Requirements",
+      "publishedAt": "2027-01-01T19:53:09.798Z",
+      "collectedAt": "2027-01-01T19:53:09.798Z",
+      "criticality": "background",
+      "trustLevel": "reported",
+      "categories": [
+        "android",
+        "policy",
+        "background"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "bce2668c1e7aa0bf",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "9a29a09afaf408cd",
+      "title": "The Engineering team builds the infrastructure that makes Claude reliable and trustworthy. We translate our research into production systems, and share what we",
+      "summary": "",
+      "sourceUrl": "https://www.anthropic.com/engineering",
+      "sourceName": "Anthropic Engineering",
+      "publishedAt": "2027-01-01T19:53:09.798Z",
+      "collectedAt": "2027-01-01T19:53:09.798Z",
+      "criticality": "background",
+      "trustLevel": "unverified",
+      "categories": [
+        "ai",
+        "ai-models"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "bd2ad267c87f4faf",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "ae6e90ac8d92d7d9",
+      "title": "Features and APIs — 17",
+      "summary": "",
+      "sourceUrl": "https://developer.android.com/about/versions/17/features",
+      "sourceName": "Android Platform Features",
+      "publishedAt": "2027-01-01T19:53:09.798Z",
+      "collectedAt": "2027-01-01T19:53:09.798Z",
+      "criticality": "background",
+      "trustLevel": "reported",
+      "categories": [
+        "android",
+        "os-release"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "8d4af81a047cd3f1",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "c862b2eec944c0fb",
+      "title": "Declare AI agent workloads once and run them from your laptop to Kubernetes with AX",
+      "summary": "",
+      "sourceUrl": "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax",
+      "sourceName": "Google Developers Blog",
+      "publishedAt": "2027-01-01T19:53:09.798Z",
+      "collectedAt": "2027-01-01T19:53:09.798Z",
+      "criticality": "background",
+      "trustLevel": "unverified",
+      "categories": [
+        "ai",
+        "ai-models"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "d3644121d0d37f8e",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "cd3bb5caa6885341",
+      "title": "Beyond the chat window: Calling Gemini Enterprise agents with A2A",
+      "summary": "",
+      "sourceUrl": "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a",
+      "sourceName": "Google Developers Blog",
+      "publishedAt": "2027-01-01T19:53:09.798Z",
+      "collectedAt": "2027-01-01T19:53:09.798Z",
+      "criticality": "background",
+      "trustLevel": "unverified",
+      "categories": [
+        "ai",
+        "ai-models"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "8c366a825d1cff70",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "d38e120c4ddd0af9",
+      "title": "Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog",
+      "summary": "",
+      "sourceUrl": "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog",
+      "sourceName": "Google Developers Blog",
+      "publishedAt": "2027-01-01T19:53:09.798Z",
+      "collectedAt": "2027-01-01T19:53:09.798Z",
+      "criticality": "background",
+      "trustLevel": "unverified",
+      "categories": [
+        "ai",
+        "ai-models"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "e75079440746fb7f",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "d5c868885dc14c02",
+      "title": "Using decision models with A2UI",
+      "summary": "",
+      "sourceUrl": "https://developers.googleblog.com/using-decision-models-with-a2ui",
+      "sourceName": "Google Developers Blog",
+      "publishedAt": "2027-01-01T19:53:09.798Z",
+      "collectedAt": "2027-01-01T19:53:09.798Z",
+      "criticality": "background",
+      "trustLevel": "unverified",
+      "categories": [
+        "ai",
+        "ai-models"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "c72ca505a7969123",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "d7417a9d3d0c707f",
+      "title": "Go agentic across robotics domains with Gemini Helium and Google Antigravity",
+      "summary": "",
+      "sourceUrl": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity",
+      "sourceName": "Google Developers Blog",
+      "publishedAt": "2027-01-01T19:53:09.798Z",
+      "collectedAt": "2027-01-01T19:53:09.798Z",
+      "criticality": "background",
+      "trustLevel": "unverified",
+      "categories": [
+        "ai",
+        "ai-models"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "eb9ff08e7c90d0cb",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "df5ba86363086d65",
+      "title": "Host-based card emulation overview",
+      "summary": "",
+      "sourceUrl": "https://developer.android.com/develop/connectivity/nfc/hce",
+      "sourceName": "Android Host Card Emulation",
+      "publishedAt": "2027-01-01T19:53:09.798Z",
+      "collectedAt": "2027-01-01T19:53:09.798Z",
+      "criticality": "background",
+      "trustLevel": "reported",
+      "categories": [
+        "android",
+        "nfc"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "1304eee61cfae624",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "dfe129b34b8ed966",
+      "title": "Securing machine-to-machine access to Gemini Enterprise agents",
+      "summary": "",
+      "sourceUrl": "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents",
+      "sourceName": "Google Developers Blog",
+      "publishedAt": "2027-01-01T19:53:09.798Z",
+      "collectedAt": "2027-01-01T19:53:09.798Z",
+      "criticality": "background",
+      "trustLevel": "unverified",
+      "categories": [
+        "ai",
+        "ai-models"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "cd8d7c421c644598",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "e7fba960c51a2195",
+      "title": "Tuning evaluation metrics to your agent's domain",
+      "summary": "",
+      "sourceUrl": "https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain",
+      "sourceName": "Google Developers Blog",
+      "publishedAt": "2027-01-01T19:53:09.798Z",
+      "collectedAt": "2027-01-01T19:53:09.798Z",
+      "criticality": "background",
+      "trustLevel": "unverified",
+      "categories": [
+        "ai",
+        "ai-models"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "b580a84cdc2ffb2d",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "eb5c109681a09d18",
+      "title": "Blog Posts",
+      "summary": "",
+      "sourceUrl": "https://ai.meta.com/blog",
+      "sourceName": "Meta AI Blog",
+      "publishedAt": "2027-01-01T19:53:09.798Z",
+      "collectedAt": "2027-01-01T19:53:09.798Z",
+      "criticality": "background",
+      "trustLevel": "unverified",
+      "categories": [
+        "ai",
+        "ai-models"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "697e052b3d50d5a2",
+      "verificationNote": "non classé : no proposals file was produced"
+    },
+    {
+      "id": "f12a1745bcbf66d5",
+      "title": "iPhone",
+      "summary": "",
+      "sourceUrl": "https://www.apple.com/iphone",
+      "sourceName": "Apple iPhone Lineup",
+      "publishedAt": "2027-01-01T19:53:09.798Z",
+      "collectedAt": "2027-01-01T19:53:09.798Z",
+      "criticality": "background",
+      "trustLevel": "unverified",
+      "categories": [
+        "ios",
+        "hardware"
+      ],
+      "tags": [],
+      "impactedProjects": [],
+      "fingerprint": "a8a6191ec390f6ba",
+      "verificationNote": "non classé : no proposals file was produced"
+    }
+  ]
+}
